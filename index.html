@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naval Command & Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LOADING SCREEN -->
+<div id="loader">
+    <div class="loader-content">
+        <div class="spinner"></div>
+        <h2>Naval Command System</h2>
+        <p>Initializing safety monitoring...</p>
+    </div>
+</div>
+
+<!-- MAIN DASHBOARD -->
+<div id="app" style="display:none;">
+    <!-- 👇 MOVE ALL YOUR EXISTING DASHBOARD CODE INSIDE THIS DIV 👇 -->
+
+
+<header>
+    <h1>🚢 Naval Command & Control System</h1>
+    <p>Real-Time Safety Monitoring</p>
+    <div id="roleSwitch">
+    <button onclick="setRole('commander')">👨‍✈️ Commander View</button>
+    <button onclick="setRole('operator')">🧑‍💻 Operator View</button>
+</div>
+
+</header>
+<div id="offlineBanner">
+    ⚠️ OFFLINE MODE — Showing Last Known Status
+</div>
+
+
+<section id="statusSection">
+    <div id="statusIndicator" class="safe">
+        <h2 id="statusText">SYSTEM SAFE</h2>
+        <span id="severityBadge" class="severity low">LOW</span>
+    </div>
+</section>
+
+<section class="infoPanel">
+    <div class="infoBox">
+        <h3>Incident</h3>
+        <p id="message">No active incident</p>
+    </div>
+    <div class="infoBox">
+        <h3>Time</h3>
+        <p id="time">--</p>
+    </div>
+    <div class="infoBox">
+        <h3>Location</h3>
+        <p id="location">--</p>
+    </div>
+</section>
+<section id="ackSection">
+    <button id="ackButton" onclick="acknowledgeAlert()" disabled>
+        ACKNOWLEDGE INCIDENT
+    </button>
+</section>
+
+
+<section class="statsPanel">
+    <div class="statBox">
+        <h3>Total Incidents</h3>
+        <p id="statTotal">0</p>
+    </div>
+
+    <div class="statBox">
+        <h3>Last 24 Hours</h3>
+        <p id="stat24">0</p>
+    </div>
+
+    <div class="statBox">
+        <h3>Today</h3>
+        <p id="statToday">0</p>
+    </div>
+</section>
+
+
+<footer>
+    <a href="history.html">📜 View Incident History</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
